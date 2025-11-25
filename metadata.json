@@ -1,0 +1,7 @@
+{
+  "name": "OmniGen AI Studio",
+  "description": "A world-class generative AI suite powered by Google Gemini 2.5 & Veo. Features Text-to-Image, Image Editing, Video Generation, and Speech Synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
